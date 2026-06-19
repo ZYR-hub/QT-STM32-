@@ -1,0 +1,21 @@
+# 编译产物
+build/
+*.o
+*.obj
+*.moc
+moc_*.cpp
+ui_*.h
+*.exe
+
+# Qt 用户配置
+*.pro.user
+
+# IDE
+.vscode/
+.idea/
+
+# 二进制/大文件
+*.mp4
+*.avi
+*.mkv
+bin/
